@@ -1,0 +1,32 @@
+# 🏦 JavaMasterSystem
+
+Sistema bancário desenvolvido em Java com arquitetura em camadas e um front-end moderno em HTML, CSS e JavaScript.
+
+## 🚀 Tecnologias
+
+- Java
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+
+## 📂 Estrutura
+
+```text
+src/
+├── application
+├── config
+├── model
+├── repository
+├── service
+└── utils
+```
+
+## 📌 Status
+
+🚧 Em desenvolvimento
+
+## 👨‍💻 Autor
+
+Roberto Caetano, desenvolvedor Backend Java
