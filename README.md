@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# 🏦 JavaMasterSystem
+# 🏦 Projeto Java - Sistema Bancário
 
 Sistema bancário desenvolvido em Java com arquitetura em camadas e um front-end moderno em HTML, CSS e JavaScript.
 
