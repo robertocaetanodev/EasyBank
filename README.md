@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏦 JavaMasterSystem
 
 Sistema bancário desenvolvido em Java com arquitetura em camadas e um front-end moderno em HTML, CSS e JavaScript.
@@ -30,3 +31,6 @@ src/
 ## 👨‍💻 Autor
 
 Roberto Caetano, desenvolvedor Backend Java
+=======
+# EasyBank
+>>>>>>> bac60ddb828ea9eb5199926fa3ca7d8bc6f9763d
